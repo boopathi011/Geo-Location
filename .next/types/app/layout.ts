@@ -1,4 +1,4 @@
-// File: D:\2d3e4889-6b27-42d3-aa8c-25aa02f6e92c_1\app\layout.tsx
+// File: D:\geo - location based attendance tracking app\app\layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
